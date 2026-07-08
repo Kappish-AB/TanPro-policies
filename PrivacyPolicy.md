@@ -11,7 +11,8 @@ This privacy policy informs users about our policies regarding the collection, u
 ### Local Data Storage
 - Your tanning sessions, skin type, preferences, and progress photos are stored locally on your device
 - We use Apple's SwiftData framework for secure local storage
-- Your personal data and photos are not transmitted to our servers
+- Your progress photos never leave your device. We operate no servers of our own — the only data that leaves your device is described under Third-Party Services below
+- We never collect your name, email address, or phone number. Nothing we or our service providers hold can be tied to who you are
 
 ### Location
 - Rays uses your location to fetch local UV index and weather forecasts
@@ -30,6 +31,7 @@ The app uses third-party services that may collect information used to identify 
 - RevenueCat
   - Handles subscription management
   - Processes purchase transactions
+  - Receives your onboarding answers (skin type, tanning goal, and preferences), tied to a random per-install identifier — never to your name or email, which we do not collect. We use this to understand which kinds of users find the app worth subscribing to
 - Apple WeatherKit
   - Provides UV and weather data for your location
 
@@ -65,6 +67,7 @@ You have full control over your data:
 - View all your stored information within the app
 - Delete any records at any time
 - Uninstall the app to remove all local data
+- Request deletion of data held by our third-party providers (usage statistics, crash reports, subscription records) by emailing hej@kappish.se — we will pass the request on to the relevant provider
 
 ## Children's Privacy
 

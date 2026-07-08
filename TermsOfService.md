@@ -54,6 +54,18 @@ Nothing in these terms excludes liability that cannot be excluded under applicab
 
 We may update these terms from time to time. Continued use of the App after changes are posted constitutes acceptance of the updated terms.
 
+## Apple App Store
+
+These terms are an agreement between you and Kappish AB only — not with Apple Inc. ("Apple"). Apple is not responsible for the App or its content. Additionally:
+
+- Your license to the App is a non-transferable license to use it on Apple-branded devices that you own or control, as permitted by the App Store Terms of Service (except that the App may be accessed by other accounts associated with you via Family Sharing or volume purchasing).
+- Apple has no obligation to provide any maintenance or support services for the App.
+- In the event of any failure of the App to conform to an applicable warranty, you may notify Apple, and Apple will refund the purchase price (if any) to you. To the maximum extent permitted by law, Apple has no other warranty obligation with respect to the App.
+- Apple is not responsible for addressing any claims by you or any third party relating to the App, including product liability claims, claims that the App fails to conform to legal or regulatory requirements, and claims arising under consumer protection or similar legislation.
+- In the event of a third-party claim that the App infringes that party's intellectual property rights, Kappish AB — not Apple — is responsible for the investigation, defense, settlement, and discharge of such claim.
+- You represent that you are not located in a country subject to a U.S. Government embargo or designated by the U.S. Government as a "terrorist supporting" country, and that you are not listed on any U.S. Government list of prohibited or restricted parties.
+- Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you.
+
 ## Governing Law
 
 These terms are governed by the laws of Sweden, without regard to conflict-of-law principles.
