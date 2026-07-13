@@ -1,10 +1,10 @@
-# Rays Privacy Policy
+# TanPro Privacy Policy
 
 Last Updated: 2026-07-08
 
 ## Introduction
 
-This privacy policy informs users about our policies regarding the collection, use, and disclosure of information when using Rays ("the Service"), operated by Kappish AB.
+This privacy policy informs users about our policies regarding the collection, use, and disclosure of information when using TanPro ("the Service"), operated by Kappish AB.
 
 ## Information Collection and Use
 
@@ -15,7 +15,7 @@ This privacy policy informs users about our policies regarding the collection, u
 - We never collect your name, email address, or phone number. Nothing we or our service providers hold can be tied to who you are
 
 ### Location
-- Rays uses your location to fetch local UV index and weather forecasts
+- TanPro uses your location to fetch local UV index and weather forecasts
 - Location requests are handled by Apple WeatherKit; we do not store your location on our servers
 - You can also pick a city manually instead of sharing your location
 

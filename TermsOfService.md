@@ -1,14 +1,14 @@
-# Rays Terms of Service
+# TanPro Terms of Service
 
 Last Updated: 2026-07-08
 
-By downloading or using Rays ("the App"), operated by Kappish AB, you agree to these terms. If you do not agree, do not use the App.
+By downloading or using TanPro ("the App"), operated by Kappish AB, you agree to these terms. If you do not agree, do not use the App.
 
 ## Important Health & Safety Warning
 
 **Tanning and UV exposure always carry risk.** There is no such thing as a completely safe tan. Exposure to ultraviolet (UV) radiation — from the sun or artificial sources — can cause sunburn, premature skin aging, eye damage, and skin cancer, including melanoma.
 
-By using Rays, you acknowledge and accept that:
+By using TanPro, you acknowledge and accept that:
 
 - The App provides **estimates only**, based on public weather forecasts and generalized skin-type models. Actual UV exposure and your skin's individual response can differ significantly.
 - The App is **not a medical device** and provides no medical advice. It is not intended to diagnose, treat, cure, or prevent any condition.
@@ -26,7 +26,7 @@ Weather and UV forecast data is provided by third parties (Apple WeatherKit) and
 
 ## Subscriptions
 
-- Rays offers optional auto-renewing subscriptions ("Rays Pro") purchased through your Apple Account.
+- TanPro offers optional auto-renewing subscriptions ("TanPro Pro") purchased through your Apple Account.
 - Payment is charged at confirmation of purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.
 - You can manage or cancel subscriptions in your device's App Store settings at any time.
 - Free trials, where offered, convert to a paid subscription unless cancelled before the trial ends.
