@@ -1,6 +1,6 @@
 # TanPro Terms of Service
 
-Last Updated: 2026-07-08
+Last Updated: 2026-07-21
 
 By downloading or using TanPro ("the App"), operated by Kappish AB, you agree to these terms. If you do not agree, do not use the App.
 
@@ -10,7 +10,7 @@ By downloading or using TanPro ("the App"), operated by Kappish AB, you agree to
 
 By using TanPro, you acknowledge and accept that:
 
-- The App provides **estimates only**, based on public weather forecasts and generalized skin-type models. Actual UV exposure and your skin's individual response can differ significantly.
+- The App provides **estimates only**, based on public weather forecasts and generalized skin-type models. If you use the optional AI skin scan, your skin type is itself an AI-based estimate from a photo and may be inaccurate. Actual UV exposure and your skin's individual response can differ significantly.
 - The App is **not a medical device** and provides no medical advice. It is not intended to diagnose, treat, cure, or prevent any condition.
 - Session timers, "safe time" estimates, and SPF suggestions are informational aids — **not guarantees against skin damage.**
 - You are solely responsible for your sun exposure decisions and for monitoring how your own skin responds.
@@ -75,4 +75,4 @@ These terms are governed by the laws of Sweden, without regard to conflict-of-la
 If you have any questions about these terms, please contact us:
 - Email: hej@kappish.se
 
-These terms are effective as of 2026-07-08
+These terms are effective as of 2026-07-21
