@@ -1,6 +1,6 @@
 # TanPro Privacy Policy
 
-Last Updated: 2026-07-08
+Last Updated: 2026-07-21
 
 ## Introduction
 
@@ -11,7 +11,8 @@ This privacy policy informs users about our policies regarding the collection, u
 ### Local Data Storage
 - Your tanning sessions, skin type, preferences, and progress photos are stored locally on your device
 - We use Apple's SwiftData framework for secure local storage
-- Your progress photos never leave your device. We operate no servers of our own — the only data that leaves your device is described under Third-Party Services below
+- Your progress photos are stored on your device and are never uploaded, with one exception you control: if you choose the optional AI skin scan during onboarding, that single selfie is sent to Google's Gemini API to estimate your skin type (see Third-Party Services below)
+- We operate no servers of our own — the only data that leaves your device is described under Third-Party Services below
 - We never collect your name, email address, or phone number. Nothing we or our service providers hold can be tied to who you are
 
 ### Location
@@ -34,12 +35,17 @@ The app uses third-party services that may collect information used to identify 
   - Receives your onboarding answers (skin type, tanning goal, and preferences), tied to a random per-install identifier — never to your name or email, which we do not collect. We use this to understand which kinds of users find the app worth subscribing to
 - Apple WeatherKit
   - Provides UV and weather data for your location
+- Google Gemini API (via Firebase AI Logic)
+  - Used only if you choose the optional AI skin scan during onboarding — you can always answer the skin-type questions instead
+  - Receives a downscaled copy of your scan selfie and returns an estimate of your skin type; the photo is not tied to your name or email, which we do not collect
+  - We use Google's paid API tier, on which Google does not use your data to train its models
 
 Links to the privacy policies of third-party service providers:
 - [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
 - [Firebase Crashlytics](https://firebase.google.com/support/privacy)
 - [RevenueCat](https://www.revenuecat.com/privacy)
 - [Apple Weather](https://weatherkit.apple.com/legal-attribution.html)
+- [Google Gemini API](https://ai.google.dev/gemini-api/terms)
 
 ### Log Data
 
@@ -82,4 +88,4 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 If you have any questions about this Privacy Policy, please contact us:
 - Email: hej@kappish.se
 
-This policy is effective as of 2026-07-08
+This policy is effective as of 2026-07-21
